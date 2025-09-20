@@ -1,0 +1,58 @@
+a {
+  text-decoration: none; /* 밑줄 제거 */
+  color: inherit; /* 부모 텍스트 색상 따라가기 */
+}
+
+.admin_nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  min-height: 100vh;
+  height: auto;
+  border-right: 1px solid #afafaf;
+}
+
+.admin_logo {
+  margin: 30px 0;
+  padding-top: 20px;
+  width: 40px;
+  height: auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.parent_menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 35px 0;
+  width: 150px;
+  height: 40px;
+  font-family: "DolbomBold";
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.arrow_down {
+  width: 20px;
+  height: auto;
+}
+
+.sub_menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+}
+
+.sub_menu li {
+  display: flex;
+  align-items: center;
+  height: 30px;
+}

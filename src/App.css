@@ -1,0 +1,65 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.main_background {
+  height: 100vh;
+  background-image: url("/src/assets/images/background_image5.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.default_background {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* 화면 전체 높이 */
+  margin-bottom: 50px;
+}
+
+.default {
+  margin: 100px 120px 0 120px;
+  text-align: left;
+}
+
+.default_path {
+  display: block;
+  width: 100%;
+  font-size: clamp(5px, 3vw, 20px);
+}
+
+.default_title {
+  margin-top: 30px;
+  display: block;
+  width: 100%;
+  font-size: clamp(30px, 7vw, 50px);
+  font-family: "DolbomBold";
+}
+
+.default_main {
+  margin: 0 120px;
+  padding-top: 30px;
+  font-size: clamp(5px, 3vw, 20px);
+  flex: 1;
+}
+
+@media (max-width: 992px) {
+  .default_background {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* 화면 전체 높이 */
+    margin-bottom: 50px;
+  }
+  .default {
+    margin: 50px 60px 0 60px;
+    text-align: left;
+  }
+
+  .default_main {
+    margin: 0 60px;
+    padding-top: 30px;
+  }
+}

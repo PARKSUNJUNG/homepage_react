@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "DolbomBold";
+  src: url("/src/assets/font/문화재돌봄체_Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DolbomRegular";
+  src: url("/src/assets/font/문화재돌봄체_Regular.ttf") format("truetype");
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "DolbomRegular";
+}

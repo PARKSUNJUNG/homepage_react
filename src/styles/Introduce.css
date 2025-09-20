@@ -1,0 +1,47 @@
+.introduce_background {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.5)
+    ),
+    url("/src/assets/images/introduce_tree.PNG") no-repeat center center;
+  background-size: contain;
+  padding: 10px 0;
+}
+
+.introduce {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+.introduce_title1 {
+  font-size: clamp(25px, 2vw, 28px);
+}
+
+.introduce_content {
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(20px, 2vw, 25px);
+  padding: 10px 200px;
+  margin: 100px 0;
+}
+
+.introduce_content p {
+  line-height: 2;
+}
+
+.introduce_group {
+  margin-top: 40px;
+  font-size: clamp(20px, 2vw, 30px);
+  text-align: end;
+}
+
+@media (max-width: 992px) {
+  .introduce_content {
+    padding: 10px 20px;
+    margin: 10px 0;
+  }
+}

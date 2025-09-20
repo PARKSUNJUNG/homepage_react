@@ -1,0 +1,84 @@
+/* 오버레이 기본 상태 */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9); /* 화면 전체 덮는 배경 */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  z-index: 2000;
+}
+
+/* 보일 때 */
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* 닫기 버튼 */
+.close_btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+.FullScreenMenu {
+  width: 17%;
+  height: 300px;
+  text-align: center;
+  justify-content: center; /* 가로 가운데 정렬 */
+  align-items: center; /* 세로 가운데 정렬 */
+  font-size: 2rem;
+}
+
+.fullscreen_menu {
+  margin: 50px 0;
+  font-size: clamp(20px, 2vw, 40px);
+  font-family: "DolbomBold";
+}
+
+.fullscreen_sub {
+  margin: 50px 0;
+  font-size: clamp(20px, 2vw, 40px);
+}
+
+.fullscreen_sub:hover {
+  color: #e9f62f;
+  font-family: "DolbomBold";
+}
+
+@media (max-width: 992px) {
+  .overlay {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .FullScreenMenu {
+    display: flex;
+    gap: 1%;
+    width: 70%;
+    height: 17%;
+    font-size: 20px;
+  }
+
+  .fullscreen_menu {
+    width: 40%;
+  }
+
+  .fullscreen_sub {
+    width: 150px;
+    margin: 25px 0;
+  }
+}

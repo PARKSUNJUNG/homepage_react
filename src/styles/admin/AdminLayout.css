@@ -1,0 +1,15 @@
+.adminPage {
+  display: flex;
+}
+
+.adminPage_right {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 40px 50px;
+}
+
+.adminMain {
+  min-height: 100vh;
+  height: auto;
+}

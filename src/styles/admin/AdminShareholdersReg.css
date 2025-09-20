@@ -1,0 +1,70 @@
+.date td {
+  border: none;
+  padding: 0 10px;
+}
+
+.datePicker {
+  border: 1px solid #bab4b4de;
+}
+
+.number {
+  display: flex;
+  justify-content: space-between;
+}
+
+.index {
+  align-content: center;
+}
+
+.add {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.add img {
+  width: 30px;
+  height: 30px;
+}
+
+.content td {
+  border: none;
+  align-content: center;
+}
+
+.content div {
+  display: flex;
+  align-items: center;
+}
+
+.content textarea {
+  width: 700px;
+  height: 120px;
+  border: 1px solid #bab4b4de;
+  font-family: "DolbomRegular";
+  font-size: 16px;
+  padding: 5px 10px;
+}
+
+.decision div {
+  display: flex;
+  align-items: center;
+}
+
+.decision label {
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+}
+
+.decision input {
+  margin-right: 10px;
+  width: 25px;
+  height: 25px;
+  accent-color: hsla(9, 82%, 53%, 0.79);
+}
+
+.share-btn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

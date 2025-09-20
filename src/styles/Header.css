@@ -1,0 +1,120 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+.header > div {
+  display: flex;
+  align-items: center; /* 세로 중앙 정렬 */
+}
+
+.header .header_logo {
+  flex: 1;
+}
+
+.header .header_logo .logo {
+  width: 40px;
+  height: auto;
+}
+
+.header .header_title {
+  flex: 5;
+  justify-content: center; /* 가운데 정렬 */
+  gap: 50px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.header .header_title .menu_wrapper {
+  position: relative;
+}
+
+.header .header_title .menu_wrapper .menu.bgdark {
+  font-family: "DolbomBold";
+  background: none;
+  border: none;
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+.header .header_title .menu_wrapper .menu.bglight {
+  font-family: "DolbomBold";
+  background: none;
+  border: none;
+  font-weight: bold;
+  font-size: 20px;
+  color: black;
+}
+
+.header .header_title .menu_wrapper .submenu.bgdark {
+  position: absolute;
+  top: 100%; /* 추가 */
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  display: none;
+  list-style: none;
+  margin: 0; /* 추가 */
+  padding: 20px 0;
+  width: 200px;
+  gap: 25px;
+}
+
+.header .header_title .menu_wrapper .submenu.bglight {
+  position: absolute;
+  top: 100%; /* 추가 */
+  left: 50%;
+  transform: translateX(-50%);
+  color: black;
+  display: none;
+  list-style: none;
+  margin: 0; /* 추가 */
+  padding: 20px 0;
+  width: 200px;
+  gap: 25px;
+}
+
+.header .header_title .menu_wrapper:hover .submenu {
+  display: flex;
+  justify-content: center;
+}
+
+.header .header_title .menu_wrapper:hover .submenu a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header .header_title .menu.bgdark:hover {
+  color: hwb(63 57% 8%);
+}
+
+.header .header_title .menu.bglight:hover {
+  color: hwb(35 6% 57%);
+}
+
+.header .header_title .submenu.bgdark li:hover {
+  color: hwb(63 57% 8%);
+}
+
+.header .header_title .submenu.bglight li:hover {
+  color: hwb(35 6% 57%);
+}
+
+@media (max-width: 992px) {
+  .header .header_title {
+    display: none;
+  }
+}
+
+.header .header_nav {
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.header .header_nav .menu {
+  width: 40px;
+  height: auto;
+}

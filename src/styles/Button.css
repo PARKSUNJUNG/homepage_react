@@ -1,0 +1,35 @@
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-family: "DolbomRegular";
+  cursor: pointer;
+  font-size: 15px;
+  margin: 10px 0;
+}
+
+.btn-registList {
+  background-color: #83a1e6;
+  color: white;
+}
+
+.regist-common {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.btn-regist {
+  background-color: #83a1e6;
+  color: white;
+}
+
+.btn-edit {
+  background-color: #83a1e6;
+  color: white;
+}
+
+.btn-delete {
+  background-color: #e90b037a;
+  color: white;
+}

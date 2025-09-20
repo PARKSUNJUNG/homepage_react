@@ -1,0 +1,40 @@
+/* 리스트 */
+.table {
+  width: 100%;
+  border-collapse: separate; /* 셀 간격 유지 */
+  border-spacing: 10px 0;
+}
+
+.table thead th {
+  padding: 12px 14px;
+  border-bottom: 2px solid #4a5e86;
+}
+
+.table tbody td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  line-height: 3;
+}
+
+/* 등록하기, 수정하기 */
+.table_col {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: separate; /* 셀 간격 유지 */
+  border-spacing: 5px;
+  font-size: 20px;
+}
+
+.table_col tbody tr th {
+  width: 10%;
+  padding: 20px 10px;
+  background-color: #ebecec;
+}
+
+.table_col tbody tr td {
+  padding: 10px 10px;
+  border-top: 1px solid #ebecec;
+  border-bottom: 1px solid #ebecec;
+}

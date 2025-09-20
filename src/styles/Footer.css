@@ -1,0 +1,35 @@
+footer {
+  display: flex;
+  flex-direction: column; /* 세로로 배치, 푸터 안의 요소들을 위해서 아래로 쌓음 */
+  justify-content: flex-end; /* 맨 아래로 정렬 */
+  bottom: 0;
+  left: 0; /* 왼쪽부터 시작 */
+  width: 100%; /* 화면 전체 너비 */
+  height: 150px;
+  background-color: #4a361d;
+  color: white;
+}
+
+.footer_common {
+  padding-left: 20px;
+  font-size: 15px;
+  font-weight: lighter;
+}
+
+.policy {
+  display: flex;
+  gap: 25px;
+  font-size: 17px;
+  font-weight: 500;
+  margin: 0 0 40px 0;
+}
+
+.info {
+  display: flex;
+  gap: 20px;
+  margin: 0 0 5px 0;
+}
+
+.copyright {
+  margin: 0 0 20px 0;
+}
